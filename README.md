@@ -1,16 +1,39 @@
-## Hi there 👋
 
-<!--
-**GloriEvo/GloriEvo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+![](https://github-colored-text-fn3z.vercel.app/api/index.js?text="I-I'm+like--+I-I'm+your+dad,+Morty.+I'm+your+fucking+dad!+It's+fucking+me,+Morty!"&color=3ec6ef&width=850&fontSize=18&height=30&x=80)
+
+
+
+
+
+<div align=right>
+
+
+
+![](https://github-colored-text-fn3z.vercel.app/api/index.js?text="Yeah,+you're+my+dad!+I'm+your+son!"&color=eac644&width=370&fontSize=18&height=30)
+
+</div>
+
+
+
+
+![](https://github-colored-text-fn3z.vercel.app/api/index.js?text="You're+my+son!"&color=3ec6ef&width=500&fontSize=18&height=30&x=80)
+
+
+##
+
+<div align=center>
+
+remaking
+
+
+##
+
+[pronouns](https://en.pronouns.page/@glorievo) ・ [straw.page](https://glorievo.straw.page)
+
+###### peep my pronouns - more info on straw
+
+
+</div>
