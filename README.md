@@ -28,8 +28,6 @@
 
 ### Darkshipper
 
-#### Mostly Rickorty (all flavors)
-
 Non-darkshippers can int as long as you're nice. ok?
 
 ###### im rlly drained right now sorry if my responses are dry
