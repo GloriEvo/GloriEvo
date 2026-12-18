@@ -28,7 +28,7 @@
 
 ### Darkshipper
 
-#### Rickorty (all flavors) & Prickcest brocon r my favorites rn
+#### Mostly Rickorty (all flavors)
 
 Non-darkshippers can int as long as you're nice. ok?
 
