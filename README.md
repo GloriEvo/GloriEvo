@@ -28,9 +28,11 @@
 
 ### Darkshipper
 
-#### I like Rickorty a lot. You can int if you're not a rickortyling as long as you're nice. ok?
+#### Rickorty (all flavors) & Prickcest brocon r my favorites rn
 
-im rlly drained right now sorry if my responses are dry
+Non-darkshippers can int as long as you're nice. ok?
+
+###### im rlly drained right now sorry if my responses are dry
 
 more 2 be added here later. peep my straw
 
