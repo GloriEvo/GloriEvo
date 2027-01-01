@@ -35,9 +35,10 @@
 
 ##
 
-[pronouns](https://en.pronouns.page/@glorievo) ⋮ [straw.page](https://glorievo.straw.page)
+[pronouns](https://en.pronouns.page/@glorievo) ⋮ straw.page
 
-###### peep my pronouns - more info on straw
+###### peep my pronouns - remaking strawpage for the #newyear <br>
+
 
 
 </div>
