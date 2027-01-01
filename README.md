@@ -22,9 +22,10 @@
 
 ###### Depressed, Anxious & Avoidant. Very likely to have dry responses, sorry! <br>
 
-Cudcomf <br>
 
-###### C+H encouraged always forever. <br>
+Cudcomf
+
+###### C+H encouraged always forever.
 
 ★
 
