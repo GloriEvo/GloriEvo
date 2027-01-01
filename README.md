@@ -20,7 +20,7 @@
 <ins>**-16 DNI**</ins> <br>
 
 
-###### Depressed, Anxious & Avoidant. Very likely to have dry responses, sorry! <br>
+###### Depressed, Anxious & Avoidant. I don't usually int first & my responses might be dry, sorry! <br>
 
 
 Cudcomf
